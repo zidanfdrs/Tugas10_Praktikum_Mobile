@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634974790826",
+    "project_id": "fir-p10-1961c",
+    "storage_bucket": "fir-p10-1961c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634974790826:android:f87e5cb053c877b276dcd3",
+        "android_client_info": {
+          "package_name": "com.example.tugas10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcuOT2IGHeApJjcsHRvBAnhiAFbsg6iko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
